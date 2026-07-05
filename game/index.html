@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Seagull vs Tourist — Play</title>
+    <meta name="description" content="A tiny browser arcade game: swoop in as a seagull, grab the chips, and dodge the tourists before time runs out." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/main.js"></script>
+    <script defer src="/assets/js/game.js"></script>
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main id="main">
+      <section>
+        <div class="wrap game-shell">
+          <div class="section-head center" style="margin-inline:auto">
+            <p class="kicker">Arcade break</p>
+            <h1 style="font-family:var(--font-display)">Seagull vs Tourist</h1>
+            <p class="muted">
+              You're a hungry gull on the seafront. Snatch as many chips as you can before the
+              timer runs out — but every tourist you bump costs you points and slows you down.
+            </p>
+          </div>
+
+          <div class="game-hud">
+            <div class="score-box">🍟 Chips: <span class="num" id="score">0</span></div>
+            <div class="score-box">🏆 Best: <span class="num" id="best">0</span></div>
+            <div class="score-box">⏱️ Time: <span class="num" id="time">45</span></div>
+          </div>
+
+          <div class="game-frame">
+            <canvas id="game-canvas" width="800" height="500" role="img"
+                    aria-label="Seagull vs Tourist game area"></canvas>
+            <div class="game-overlay" id="overlay">
+              <div>
+                <h3 id="overlay-title">Ready to swoop?</h3>
+                <p id="overlay-text">
+                  Move with the arrow keys or WASD — or just drag on a touchscreen.
+                  Grab the golden chips, dodge the tourists.
+                </p>
+                <button class="btn btn-primary" id="start-btn">Start game</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="controls-hint">
+            Controls: <strong>← ↑ → ↓</strong> / <strong>WASD</strong> to fly · touch and drag on mobile · <strong>P</strong> to pause
+          </p>
+
+          <div class="callout">
+            The real thing is even better at this: an actual gull would spot your chips from the air,
+            time its approach, and read your body language before striking. See the
+            <a href="/lifestyle/">lifestyle page</a> for how.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+  </body>
+</html>

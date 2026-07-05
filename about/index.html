@@ -1,15 +1,112 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>About</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <title>About — The Seagulls Site</title>
+    <meta name="description" content="About this site: why seagulls, what it covers, how it's built, and how to run and deploy it on Cloudflare Pages." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/main.js"></script>
   </head>
   <body>
-    <h1>About</h1>
-    <p><a href="/">Back home</a></p>
+    <div id="site-header"></div>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <p class="eyebrow">About</p>
+          <h1>Why a whole site about seagulls?</h1>
+          <p class="lead">
+            Because they're one of the few animals that beat us at our own game of adaptability —
+            and almost nobody stops to notice. This site makes the case, in three modes.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="split">
+            <div>
+              <h2>The premise</h2>
+              <p class="muted">
+                Humans are proud generalists, but we truly master only one environment: land. To
+                enter the sea or the sky we need boats, wetsuits, and aircraft. A seagull is born
+                fluent in all three — walking, swimming, and flying — and switches between them
+                without a second thought.
+              </p>
+              <p class="muted">
+                This site celebrates that. It explains <a href="/adaptations/">how a gull's body is
+                adapted</a> to each environment, explores its clever
+                <a href="/lifestyle/">scavenging lifestyle</a>, and lets you
+                <a href="/game/">play as one</a> in a small arcade game.
+              </p>
+            </div>
+            <div class="card">
+              <h3 class="mt-0">What's inside</h3>
+              <ul class="feature-list">
+                <li><span class="bullet">🏠</span><div><h3>Home</h3><p class="muted">The big idea and a seagull-vs-human scorecard.</p></div></li>
+                <li><span class="bullet">🧬</span><div><h3>Adaptations</h3><p class="muted">The anatomy behind land, sea, and air.</p></div></li>
+                <li><span class="bullet">🍟</span><div><h3>Lifestyle</h3><p class="muted">Scavenging, intelligence, and life alongside people.</p></div></li>
+                <li><span class="bullet">🎮</span><div><h3>Game</h3><p class="muted">Seagull vs Tourist — grab chips, dodge crowds.</p></div></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Under the hood</p>
+            <h2>How it's built</h2>
+            <p class="muted">
+              Deliberately simple: hand-written HTML, CSS, and vanilla JavaScript. No framework,
+              no build step, no dependencies — just static files served straight to the browser.
+            </p>
+          </div>
+          <div class="grid grid-3">
+            <article class="card">
+              <span class="icon">📄</span>
+              <h3>Static HTML</h3>
+              <p class="muted">One folder per page. Shared header and footer are injected by a tiny script to keep markup DRY.</p>
+            </article>
+            <article class="card">
+              <span class="icon">🎨</span>
+              <h3>One CSS system</h3>
+              <p class="muted">A single stylesheet with CSS custom properties, a coastal palette, and automatic light/dark support.</p>
+            </article>
+            <article class="card">
+              <span class="icon">☁️</span>
+              <h3>Cloudflare Pages</h3>
+              <p class="muted">No build command needed — point Pages at the repo root and the site deploys as-is.</p>
+            </article>
+          </div>
+          <div class="callout">
+            Want the full picture? The <a href="https://github.com/gcameron00/seagulls">README</a>
+            covers the project structure, local preview, and deployment, and the implementation plan
+            documents how it was built and what could come next.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap center">
+          <h2>A note on accuracy &amp; tone</h2>
+          <p class="muted" style="max-width:60ch;margin-inline:auto">
+            The content is written to be broadly accurate and genuinely appreciative of gulls,
+            while keeping a light, playful tone. It's an enthusiast's tribute, not a peer-reviewed
+            ornithology paper — corrections and additions are very welcome.
+          </p>
+          <div class="cta-row" style="justify-content:center">
+            <a class="btn btn-primary" href="/adaptations/">Start with the adaptations →</a>
+            <a class="btn btn-ghost" href="/">Back home</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
   </body>
 </html>
